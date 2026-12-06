@@ -1,6 +1,6 @@
 // Regenera los íconos y las imágenes para compartir del sitio de ClawCrew.
 //
-// Fuente única: assets/img/source/icon.png (cuadrado; el cangrejo original de 1254 px).
+// Fuente única: assets/img/source/icon.png (cuadrado; el cangrejo azul de 1254 px).
 // Para cambiar el ícono: reemplaza ese archivo y corre, desde la raíz del sitio:
 //
 //     swift tools/make_assets.swift
@@ -27,9 +27,9 @@ func rgb(_ r: CGFloat, _ g: CGFloat, _ b: CGFloat, _ a: CGFloat = 1) -> CGColor 
 }
 
 let BG = rgb(11, 13, 18)          // #0B0D12
-let ORANGE = rgb(255, 107, 28)    // #FF6B1C
-let EMBER = rgb(255, 61, 46)      // #FF3D2E
-let PEACH = rgb(255, 185, 138)    // #FFB98A
+let ORANGE = rgb(31, 200, 232)    // #1FC8E8 (acento turquesa)
+let EMBER = rgb(139, 92, 255)      // #8B5CFF (violeta)
+let PEACH = rgb(158, 235, 250)    // #9EEBFA
 let WHITE = rgb(245, 246, 248)
 let MUTED = rgb(161, 166, 179)
 let space = CGColorSpace(name: CGColorSpace.sRGB)!
@@ -185,7 +185,7 @@ func makeOG(_ name: String, lema: [String], sub: String) {
             let mask = m.makeImage()!
             c.saveGState()
             c.clip(to: CGRect(x: 0, y: 0, width: W, height: H), mask: mask)
-            let g = CGGradient(colorsSpace: space, colors: [rgb(255, 160, 90), rgb(255, 96, 60)] as CFArray, locations: [0, 1])!
+            let g = CGGradient(colorsSpace: space, colors: [rgb(92, 225, 245), rgb(178, 107, 255)] as CFArray, locations: [0, 1])!
             c.drawLinearGradient(g, start: CGPoint(x: x, y: 0), end: CGPoint(x: x + width(l), y: 0), options: [])
             c.restoreGState()
         } else {
