@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>Privacy Policy · ClawCrew</title>
+  <meta name="description" content="How ClawCrew handles your data: no accounts, no analytics, no ads and no tracking. Conversations stay on your own Mac and devices.">
+  <meta name="theme-color" content="#0B0D12">
+  <link rel="canonical" href="https://llcaballeroll.github.io/ClawCrew_WEB/privacy.html">
+  <link rel="alternate" hreflang="en" href="https://llcaballeroll.github.io/ClawCrew_WEB/privacy.html">
+  <link rel="alternate" hreflang="es" href="https://llcaballeroll.github.io/ClawCrew_WEB/es/privacy.html">
+  <link rel="alternate" hreflang="x-default" href="https://llcaballeroll.github.io/ClawCrew_WEB/privacy.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ClawCrew">
+  <meta property="og:title" content="Privacy Policy · ClawCrew">
+  <meta property="og:description" content="How ClawCrew handles your data: no accounts, no analytics, no ads and no tracking. Conversations stay on your own Mac and devices.">
+  <meta property="og:url" content="https://llcaballeroll.github.io/ClawCrew_WEB/privacy.html">
+  <meta property="og:image" content="https://llcaballeroll.github.io/ClawCrew_WEB/assets/img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/icon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/img/icon-180.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="nav">
+    <nav class="wrap nav-inner" aria-label="Main">
+      <a class="brand" href="./"><img src="assets/img/icon-180.png" alt="" width="28" height="28">ClawCrew</a>
+      <div class="nav-links">
+        <a href="./">Home</a>
+        <a href="privacy.html" aria-current="page">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="support.html">Support</a>
+        <a class="lang" href="es/privacy.html" hreflang="es" lang="es">Español</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="doc">
+    <div class="wrap narrow">
+      <h1>Privacy Policy</h1>
+      <p class="updated">Effective date: December 6, 2026</p>
+      <p class="lead">ClawCrew is an iPhone and Apple Watch app, with a free companion Mac app (“ClawCrew for Mac”), for talking to the Claude Code agents that run on your own Mac. It is made by Luis Angel Caballero Jardón, Mexico (“we”). This policy explains what happens with your information when you use ClawCrew.</p>
+
+      <div class="summary-box">
+        <h2>In short</h2>
+        <ul>
+          <li>No accounts, no analytics, no ads, no tracking and no third-party SDKs.</li>
+          <li>Your conversations, history, avatars and settings stay on your own Mac and devices. Your iPhone and Apple Watch talk directly to your Mac over your local network.</li>
+          <li>Your voice is sent to your own Mac and turned into text there. It is not sent to us.</li>
+          <li>What you send to your agents is handled by Claude Code on your Mac, under your own Anthropic account. ClawCrew does not receive it.</li>
+          <li>To deliver notifications, a short message passes through our relay to Apple. The relay does not store it.</li>
+        </ul>
+      </div>
+
+      <h2>1. Who is responsible</h2>
+      <p>The person responsible for ClawCrew and for this policy is Luis Angel Caballero Jardón, an independent developer based in Mexico. You can reach us at <a href="mailto:soporte.clawcrew@outlook.com">soporte.clawcrew@outlook.com</a>.</p>
+
+      <h2>2. What ClawCrew stores and where</h2>
+      <p>ClawCrew keeps your conversations with your agents, their history, the avatar and Memoji images you choose and your settings. All of it is stored:</p>
+      <ul>
+        <li><strong>On your Mac</strong>, in the <code>~/.clawcrew</code> folder of your user account.</li>
+        <li><strong>On your iPhone and Apple Watch</strong>, inside the app’s own storage.</li>
+      </ul>
+      <p>We do not run servers that store this information, and we have no access to it. Your iPhone and Apple Watch connect directly to your Mac over your local network, using a private pairing token that is created when you scan the QR code shown by ClawCrew for Mac.</p>
+      <p>You can remove this data at any time by deleting the <code>~/.clawcrew</code> folder on your Mac and deleting the app from your iPhone and Apple Watch.</p>
+
+      <h2>3. Your voice</h2>
+      <p>The microphone records only while you hold the talk button. The audio is sent to your own Mac, where it is turned into text on the device by macOS speech recognition. The audio is not sent to us.</p>
+
+      <h2>4. Claude Code and Anthropic</h2>
+      <p>The orders and answers you send to your agents are delivered to Claude Code on your Mac. Claude Code processes them with your own Anthropic account and under Anthropic’s terms and privacy policy. ClawCrew does not receive that content, and we are not responsible for how Anthropic handles it.</p>
+
+      <h2>5. Notifications</h2>
+      <p>When you are away from your Mac, ClawCrew can notify you that an agent finished, asked for permission or asked a question. To deliver these notifications:</p>
+      <ul>
+        <li>Your device’s push token and the text of the notification (the agent’s name and a short message, up to about 240 characters) pass through the ClawCrew relay, a Cloudflare Worker, on their way to the Apple Push Notification service.</li>
+        <li>The relay does not store tokens or messages and keeps no logs of their content.</li>
+        <li>Apple delivers the notification to your device under its own privacy policy.</li>
+      </ul>
+      <p>You can turn notifications off at any time in your iPhone’s Settings.</p>
+
+      <h2>6. What ClawCrew for Mac changes on your Mac</h2>
+      <ul>
+        <li><strong>Claude Code hooks:</strong> so that each Claude Code window appears on your iPhone and Apple Watch, ClawCrew for Mac adds hooks to <code>~/.claude/settings.json</code>. It keeps a backup of that file, and you can turn this connection off from the ClawCrew menu.</li>
+        <li><strong>Terminal:</strong> to deliver the orders you send from your iPhone or Apple Watch, ClawCrew for Mac may type them into the matching Terminal window. macOS asks for your permission first (Automation). It does this only to deliver your orders.</li>
+      </ul>
+
+      <h2>7. Device permissions</h2>
+      <ul>
+        <li><strong>Microphone</strong> (iPhone and Apple Watch): to dictate orders while you hold the button.</li>
+        <li><strong>Local network</strong> (iPhone): to connect to your Mac.</li>
+        <li><strong>Notifications</strong> (iPhone and Apple Watch): to let you know when an agent needs you.</li>
+        <li><strong>Automation of Terminal</strong> (Mac): to type your orders into Claude Code’s window.</li>
+      </ul>
+      <p>You can turn any permission off in your device settings. Some features will stop working without it.</p>
+
+      <h2>8. No analytics, no ads and no tracking</h2>
+      <p>ClawCrew includes no analytics, no advertising, no tracking and no third-party SDKs. We do not sell or share data with anyone, and we do not track you across apps or websites. If you choose to share crash reports with developers in your device settings, Apple may give us anonymous crash data.</p>
+
+      <h2>9. This website</h2>
+      <p>This site is hosted on GitHub Pages and uses no cookies, analytics or trackers. GitHub may process technical data, such as your IP address, to deliver the page securely, under its own privacy policy. The ClawCrew for Mac download is also served by GitHub.</p>
+
+      <h2>10. Children</h2>
+      <p>ClawCrew is a tool for software developers and is not directed to children. We do not knowingly collect information from children.</p>
+
+      <h2>11. Your rights</h2>
+      <p>Because we do not hold your data, you control it directly on your own Mac and devices. If you have any question about your privacy or want to exercise a right under the laws of your country, including your ARCO rights under Mexican data protection law, write to us and we will reply.</p>
+
+      <h2>12. Changes</h2>
+      <p>If we change this policy, we will publish the new version on this page with a new date.</p>
+
+      <h2>13. Contact</h2>
+      <p><a href="mailto:soporte.clawcrew@outlook.com">soporte.clawcrew@outlook.com</a><br>Luis Angel Caballero Jardón, Mexico.</p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="./"><img src="assets/img/icon-180.png" alt="" width="28" height="28" loading="lazy">ClawCrew</a>
+      <nav aria-label="Footer">
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+        <a href="mailto:soporte.clawcrew@outlook.com">soporte.clawcrew@outlook.com</a>
+        <a href="es/privacy.html" hreflang="es" lang="es">Español</a>
+      </nav>
+      <p class="tm">Claude and Claude Code are trademarks of Anthropic, PBC. ClawCrew is an independent app and is not affiliated with or endorsed by Anthropic.</p>
+      <p>© 2026 Luis Angel Caballero Jardón. Apple, iPhone, Mac, Apple Watch, Memoji and macOS are trademarks of Apple Inc.</p>
+    </div>
+  </footer>
+</body>
+</html>

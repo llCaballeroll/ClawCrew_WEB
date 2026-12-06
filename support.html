@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>Support · ClawCrew</title>
+  <meta name="description" content="Help with ClawCrew: pairing your iPhone and Mac, Wi-Fi, notifications, Claude Code, Terminal permissions and demo mode.">
+  <meta name="theme-color" content="#0B0D12">
+  <link rel="canonical" href="https://llcaballeroll.github.io/ClawCrew_WEB/support.html">
+  <link rel="alternate" hreflang="en" href="https://llcaballeroll.github.io/ClawCrew_WEB/support.html">
+  <link rel="alternate" hreflang="es" href="https://llcaballeroll.github.io/ClawCrew_WEB/es/support.html">
+  <link rel="alternate" hreflang="x-default" href="https://llcaballeroll.github.io/ClawCrew_WEB/support.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ClawCrew">
+  <meta property="og:title" content="Support · ClawCrew">
+  <meta property="og:description" content="Help with ClawCrew: pairing your iPhone and Mac, Wi-Fi, notifications, Claude Code, Terminal permissions and demo mode.">
+  <meta property="og:url" content="https://llcaballeroll.github.io/ClawCrew_WEB/support.html">
+  <meta property="og:image" content="https://llcaballeroll.github.io/ClawCrew_WEB/assets/img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/icon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/img/icon-180.png">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="nav">
+    <nav class="wrap nav-inner" aria-label="Main">
+      <a class="brand" href="./"><img src="assets/img/icon-180.png" alt="" width="28" height="28">ClawCrew</a>
+      <div class="nav-links">
+        <a href="./">Home</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="support.html" aria-current="page">Support</a>
+        <a class="lang" href="es/support.html" hreflang="es" lang="es">Español</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="doc">
+    <div class="wrap narrow">
+      <h1>Support</h1>
+      <p class="lead">We are here to help. Write to us and you will receive a reply from the developer, usually within two business days.</p>
+
+      <div class="mail-card">
+        <div>
+          <p>Email</p>
+          <p class="addr">soporte.clawcrew@outlook.com</p>
+        </div>
+        <a class="btn" href="mailto:soporte.clawcrew@outlook.com?subject=ClawCrew%20support">Write to us</a>
+      </div>
+      <p>To help us solve it faster, include your devices (Mac, iPhone, Apple Watch), their system versions, the ClawCrew version and the steps that led to the problem. Please do not send code, keys or conversations with confidential information.</p>
+
+      <h2>Get started</h2>
+      <ol>
+        <li><a href="https://github.com/llCaballeroll/ClawCrew_WEB/releases/latest/download/ClawCrew.dmg">Download ClawCrew for Mac</a>, open the file and drag ClawCrew to your Applications folder.</li>
+        <li>Open ClawCrew. It lives in the menu bar.</li>
+        <li>Install ClawCrew on your iPhone and Apple Watch and scan the QR code shown by the Mac app.</li>
+        <li>Open <code>claude</code> in Terminal. A new character appears on your iPhone and watch.</li>
+      </ol>
+      <p>You need macOS 26, iOS 26, watchOS 26 and Claude Code installed on your Mac with your own Claude subscription or account.</p>
+
+      <h2>Common questions</h2>
+      <h3>How do I pair my iPhone with my Mac?</h3>
+      <p>Open ClawCrew for Mac from the menu bar and show the pairing QR code. Scan it with your iPhone. Your Apple Watch gets the pairing from your iPhone. If you set up a new iPhone or the pairing stops working, scan the code again.</p>
+      <h3>My iPhone or Apple Watch cannot reach the Mac.</h3>
+      <p>Your iPhone and Apple Watch must be on the same Wi-Fi network as your Mac. Check that the Mac is on and awake, that ClawCrew is running in the menu bar and that Local Network access is allowed for ClawCrew on your iPhone (Settings › Privacy &amp; Security › Local Network). Some guest or office networks block connections between devices; in that case, use another network.</p>
+      <h3>Notifications are not arriving.</h3>
+      <ul>
+        <li>Allow notifications for ClawCrew on your iPhone: Settings › Notifications › ClawCrew. Check that a Focus is not silencing them.</li>
+        <li>ClawCrew notifies you when you are away from the Mac. If you are using the Mac, you will see the question there instead.</li>
+        <li>Your Mac must be on, awake and connected to the internet to send them.</li>
+      </ul>
+      <h3>ClawCrew says “Claude Code not found”.</h3>
+      <p>ClawCrew for Mac works with the Claude Code installed on your Mac. Install Claude Code, open Terminal and check that the <code>claude</code> command starts and that you are signed in. Then quit and reopen ClawCrew for Mac.</p>
+      <h3>My orders do not reach the Terminal window.</h3>
+      <p>ClawCrew for Mac types your orders into the Claude Code window in Terminal, and macOS asks for permission first. If you declined it, open System Settings › Privacy &amp; Security › Automation, find ClawCrew and turn on Terminal. Then try again.</p>
+      <h3>How do I turn off the Terminal connection?</h3>
+      <p>Open the ClawCrew menu in the menu bar and turn off the Terminal connection. ClawCrew removes its hooks from <code>~/.claude/settings.json</code>, and your Claude Code windows stop appearing on your iPhone and watch. A backup of that file was kept when the hooks were added. You can turn the connection back on from the same menu.</p>
+      <h3>Can I try ClawCrew without a Mac?</h3>
+      <p>Yes. The iPhone app includes a demo mode, so you can see the crew and the chat before you set up ClawCrew for Mac.</p>
+      <h3>Is ClawCrew made by Anthropic?</h3>
+      <p>No. ClawCrew is an independent app that works with Claude Code. Questions about your Claude subscription or account should go to Anthropic.</p>
+
+      <p>More answers in the <a href="./#faq">FAQ</a>. Read our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms of Use</a>.</p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="./"><img src="assets/img/icon-180.png" alt="" width="28" height="28" loading="lazy">ClawCrew</a>
+      <nav aria-label="Footer">
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+        <a href="mailto:soporte.clawcrew@outlook.com">soporte.clawcrew@outlook.com</a>
+        <a href="es/support.html" hreflang="es" lang="es">Español</a>
+      </nav>
+      <p class="tm">Claude and Claude Code are trademarks of Anthropic, PBC. ClawCrew is an independent app and is not affiliated with or endorsed by Anthropic.</p>
+      <p>© 2026 Luis Angel Caballero Jardón. Apple, iPhone, Mac, Apple Watch, Memoji and macOS are trademarks of Apple Inc.</p>
+    </div>
+  </footer>
+</body>
+</html>

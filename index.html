@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <title>ClawCrew · Talk to your Claude Code agents from iPhone and Apple Watch</title>
+  <meta name="description" content="Every Claude Code window on your Mac becomes an animated character on your iPhone and Apple Watch. Dictate orders, hear replies, approve permissions and answer questions from your wrist.">
+  <meta name="theme-color" content="#0B0D12">
+  <link rel="canonical" href="https://llcaballeroll.github.io/ClawCrew_WEB/">
+  <link rel="alternate" hreflang="en" href="https://llcaballeroll.github.io/ClawCrew_WEB/">
+  <link rel="alternate" hreflang="es" href="https://llcaballeroll.github.io/ClawCrew_WEB/es/">
+  <link rel="alternate" hreflang="x-default" href="https://llcaballeroll.github.io/ClawCrew_WEB/">
+  <!-- Smart App Banner: quitar el comentario y poner el ID cuando la app esté publicada.
+  <meta name="apple-itunes-app" content="app-id=0000000000">
+  -->
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="ClawCrew">
+  <meta property="og:title" content="ClawCrew · Your coding crew. On your wrist.">
+  <meta property="og:description" content="Talk to the Claude Code agents running on your Mac from your iPhone and Apple Watch. Dictate, listen, approve and answer from your wrist.">
+  <meta property="og:url" content="https://llcaballeroll.github.io/ClawCrew_WEB/">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_MX">
+  <meta property="og:image" content="https://llcaballeroll.github.io/ClawCrew_WEB/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="ClawCrew icon, an orange pixel crab holding an iPhone and an Apple Watch, with the tagline Your coding crew. On your wrist.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ClawCrew · Your coding crew. On your wrist.">
+  <meta name="twitter:description" content="Talk to your Claude Code agents from iPhone and Apple Watch.">
+  <meta name="twitter:image" content="https://llcaballeroll.github.io/ClawCrew_WEB/assets/img/og-image.jpg">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/img/icon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/img/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/img/icon-180.png">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "ClawCrew",
+    "operatingSystem": "iOS 26, watchOS 26, macOS 26",
+    "applicationCategory": "DeveloperApplication",
+    "description": "Talk to the Claude Code agents running on your Mac from your iPhone and Apple Watch.",
+    "author": { "@type": "Person", "name": "Luis Angel Caballero Jardón" },
+    "image": "https://llcaballeroll.github.io/ClawCrew_WEB/assets/img/icon-512.png",
+    "url": "https://llcaballeroll.github.io/ClawCrew_WEB/"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <nav class="wrap nav-inner" aria-label="Main">
+      <a class="brand" href="./"><img src="assets/img/icon-180.png" alt="" width="28" height="28">ClawCrew</a>
+      <div class="nav-links">
+        <a href="#crew">The crew</a>
+        <a href="#watch">Apple Watch</a>
+        <a href="#how">How it works</a>
+        <a href="#faq">FAQ</a>
+        <a class="lang" href="es/" hreflang="es" lang="es">Español</a>
+      </div>
+      <a class="btn" href="#download">Download</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap">
+        <img class="hero-crab" src="assets/img/crab-960.png" alt="ClawCrew, an orange pixel crab holding an iPhone and an Apple Watch" width="960" height="960" fetchpriority="high">
+        <h1 id="hero-title">
+          <span class="name">ClawCrew</span>
+          <span class="tagline"><span>Your coding crew.</span> <span class="grad-text">On your wrist.</span></span>
+        </h1>
+        <p class="lead">Every Claude Code window you open on your Mac shows up as an animated character on your iPhone and Apple Watch. Give it orders by voice, hear its replies and approve what it asks for, without going back to your desk.</p>
+        <p class="works-with">Works with Claude Code</p>
+        <div class="store-row" id="download">
+          <a class="store" href="https://github.com/llCaballeroll/ClawCrew_WEB/releases/latest/download/ClawCrew.dmg"><span class="store-kicker">ClawCrew for Mac</span><span class="store-name">Download for Mac</span></a>
+          <a class="store soon" href="#" data-store="ios"><span class="store-kicker">Coming soon</span><span class="store-name">App Store</span></a>
+        </div>
+        <p class="hero-note">Free · macOS 26 · Apple silicon &amp; Intel. The iPhone and Apple Watch app is coming soon to the App Store.</p>
+      </div>
+    </section>
+
+    <!-- La tripulación -->
+    <section class="section" id="crew" aria-labelledby="crew-title">
+      <div class="wrap">
+        <div class="device-row">
+          <div class="device-copy reveal">
+            <span class="eyebrow">The crew</span>
+            <h2 class="headline" id="crew-title">Every terminal gets a face.</h2>
+            <p>Open <code>claude</code> in a Terminal window and a new crew member appears on your iPhone and Apple Watch. Close the window and it leaves. You can also create agents right from your iPhone.</p>
+            <ul class="ticks">
+              <li>Pixel art characters, Apple emoji or your own Memoji.</li>
+              <li>They move to show what is going on: thinking, working, waiting for you or done.</li>
+              <li>One character per window, so you always know who is who.</li>
+            </ul>
+          </div>
+          <div class="device-visual reveal">
+            <div class="terminal" role="img" aria-label="Three Terminal windows running Claude Code, each shown as a character with its current state">
+              <div class="bar"><i></i><i></i><i></i></div>
+              <ul>
+                <li><span class="cmd">~/web-app <b>claude</b></span><span class="who"><img class="sprite bob" src="assets/img/crew/robot.png" alt="" width="18" height="17">Working</span></li>
+                <li><span class="cmd">~/api <b>claude</b></span><span class="who"><img class="sprite bob" src="assets/img/crew/ajolote.png" alt="" width="18" height="17">Needs your OK</span></li>
+                <li><span class="cmd">~/docs <b>claude</b></span><span class="who"><img class="sprite bob" src="assets/img/crew/michi.png" alt="" width="18" height="17">Done</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <ul class="crew-grid reveal" aria-label="Pixel art characters">
+          <li><img class="sprite bob" src="assets/img/crew/robot.png" alt="" width="18" height="17">Robot</li>
+          <li><img class="sprite bob" src="assets/img/crew/slime.png" alt="" width="18" height="17">Slime</li>
+          <li><img class="sprite bob" src="assets/img/crew/fantasma.png" alt="" width="18" height="17">Ghost</li>
+          <li><img class="sprite bob" src="assets/img/crew/michi.png" alt="" width="18" height="17">Cat</li>
+          <li><img class="sprite bob" src="assets/img/crew/ajolote.png" alt="" width="18" height="17">Axolotl</li>
+          <li><img class="sprite bob" src="assets/img/crew/nopal.png" alt="" width="18" height="17">Cactus</li>
+          <li><img class="sprite bob" src="assets/img/crew/hongo.png" alt="" width="18" height="17">Mushroom</li>
+          <li><img class="sprite bob" src="assets/img/crew/astro.png" alt="" width="18" height="17">Astronaut</li>
+          <li><img class="sprite bob" src="assets/img/crew/dragon.png" alt="" width="18" height="17">Dragon</li>
+          <li><img class="sprite bob" src="assets/img/crew/taco.png" alt="" width="18" height="17">Taco</li>
+          <li><img class="sprite bob" src="assets/img/crew/cafe.png" alt="" width="18" height="17">Coffee</li>
+          <li><img class="sprite bob" src="assets/img/crew/pulpo.png" alt="" width="18" height="17">Octopus</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Diferenciadores -->
+    <section class="section" id="why" aria-labelledby="why-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <span class="eyebrow">Why ClawCrew</span>
+          <h2 class="headline" id="why-title">Step away from the Mac.<br>Keep your agents moving.</h2>
+          <p class="lead">Your agents keep working while you make coffee, walk around or sit in a meeting. ClawCrew lets you keep up with them and unblock them from your wrist.</p>
+        </div>
+        <div class="pillars">
+          <article class="card reveal">
+            <span class="num">01</span>
+            <h3>Talk, don’t type.</h3>
+            <p>Hold the button on your Apple Watch and say what you need. Your words are turned into text on your own Mac and sent to the agent you chose.</p>
+          </article>
+          <article class="card reveal">
+            <span class="num">02</span>
+            <h3>Hear the reply.</h3>
+            <p>Replies are read aloud. Prefer to read? They stay in the chat, with a button to hear them again.</p>
+          </article>
+          <article class="card reveal">
+            <span class="num">03</span>
+            <h3>Approve with a hold.</h3>
+            <p>When an agent asks for permission, hold to allow it, or deny it. When it asks a multiple-choice question, tap your answer.</p>
+          </article>
+          <article class="card reveal">
+            <span class="num">04</span>
+            <h3>Know when they need you.</h3>
+            <p>If you are away from the Mac, you get a notification when an agent finishes, asks for permission or has a question. Reply or approve right from the notification.</p>
+          </article>
+          <article class="card reveal">
+            <span class="num">05</span>
+            <h3>See what they see.</h3>
+            <p>Agents can send images and screenshots to your iPhone and Apple Watch, so you can check a result without walking back to the screen.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Apple Watch -->
+    <section class="section" id="watch" aria-labelledby="watch-title">
+      <div class="wrap">
+        <div class="device-row flip">
+          <div class="device-copy reveal">
+            <span class="eyebrow">Apple Watch</span>
+            <h2 class="headline" id="watch-title">Your agents, one hold away.</h2>
+            <p>The watch is built for quick moments: pick a crew member, hold to talk, and let go. When an agent needs a decision, the answer is right under your thumb.</p>
+            <ul class="ticks">
+              <li>Hold to talk. Let go to send.</li>
+              <li>Hold to allow a permission, or deny it.</li>
+              <li>Answer multiple-choice questions with a tap.</li>
+              <li>Replies spoken aloud, or read them in the chat.</li>
+            </ul>
+          </div>
+          <div class="device-visual reveal">
+            <div class="watch-pair" role="img" aria-label="Two Apple Watch screens: one with a character and a Hold to talk button, another asking for permission with a Hold to allow button">
+              <div class="watch-mock">
+                <span class="bubble">Tests are green. Want me to open the PR?</span>
+                <img class="sprite bob" src="assets/img/crew/robot.png" alt="" width="18" height="17">
+                <span class="hold">Hold to talk</span>
+              </div>
+              <div class="watch-mock">
+                <span class="bubble">Allow running <code>npm install</code>?</span>
+                <img class="sprite bob" src="assets/img/crew/ajolote.png" alt="" width="18" height="17">
+                <span class="hold allow">Hold to allow</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cómo funciona -->
+    <section class="section" id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">How it works</span>
+          <h2 class="headline" id="how-title">Set up in a minute.</h2>
+        </div>
+        <ol class="steps">
+          <li class="reveal">
+            <h3>Install ClawCrew for Mac.</h3>
+            <p>A free menu bar app. It connects to the Claude Code you already have installed, with your own account.</p>
+          </li>
+          <li class="reveal">
+            <h3>Scan the QR code.</h3>
+            <p>The Mac app shows a QR code. Scan it with your iPhone to pair them. Your Apple Watch is ready too.</p>
+          </li>
+          <li class="reveal">
+            <h3>Open Claude Code.</h3>
+            <p>Every Claude Code window you open appears as a character on your iPhone and watch. Talk to it from anywhere at home or in the office.</p>
+          </li>
+        </ol>
+        <p class="fine center">Your iPhone and Apple Watch must be on the same Wi-Fi network as your Mac.</p>
+      </div>
+    </section>
+
+    <!-- Dispositivos -->
+    <section class="section" id="devices" aria-labelledby="devices-title">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">iPhone · Apple Watch · Mac</span>
+          <h2 class="headline" id="devices-title">Three devices. One crew.</h2>
+        </div>
+        <div class="cards">
+          <article class="card reveal">
+            <h3>iPhone.</h3>
+            <p>Your whole crew at a glance, with the full chat for each agent.</p>
+            <ul class="ticks">
+              <li>Create new agents.</li>
+              <li>Choose pixel art, emoji or your Memoji.</li>
+              <li>Images and screenshots from your agents.</li>
+              <li>Demo mode to try it without a Mac.</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <h3>Apple Watch.</h3>
+            <p>The fastest way to keep an agent moving.</p>
+            <ul class="ticks">
+              <li>Dictate orders with a hold.</li>
+              <li>Hear replies spoken aloud.</li>
+              <li>Allow, deny and answer questions.</li>
+            </ul>
+          </article>
+          <article class="card reveal">
+            <h3>ClawCrew for Mac.</h3>
+            <p>A free menu bar app that links your Claude Code windows with your iPhone and watch.</p>
+            <ul class="ticks">
+              <li>Shows the QR code to pair.</li>
+              <li>Keeps your conversations on your Mac.</li>
+              <li>Terminal connection you can turn off from the menu.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacidad -->
+    <section class="section privacy-band" id="privacy" aria-labelledby="privacy-title">
+      <div class="wrap">
+        <div class="center reveal">
+          <span class="eyebrow">Privacy</span>
+          <h2 class="headline" id="privacy-title">Your code talk stays home.</h2>
+          <p class="lead">Your iPhone and Apple Watch talk directly to your own Mac over your local network. Conversations, history and settings stay on your Mac and your devices.</p>
+        </div>
+        <div class="facts reveal">
+          <div class="fact"><strong>On your Mac.</strong><span>Conversations, history and avatars are kept on your Mac and devices, not on our servers.</span></div>
+          <div class="fact"><strong>No account.</strong><span>Nothing to sign up for. Pair once with a QR code.</span></div>
+          <div class="fact"><strong>Voice on your Mac.</strong><span>The microphone records only while you hold the button. Speech is turned into text on your Mac.</span></div>
+          <div class="fact"><strong>No tracking.</strong><span>No analytics, no ads and no third-party SDKs.</span></div>
+        </div>
+        <p class="fine center">Notifications pass through a relay that does not store them. Details in the <a href="privacy.html">Privacy Policy</a>.</p>
+      </div>
+    </section>
+
+    <!-- Requisitos -->
+    <section class="section" id="requirements" aria-labelledby="req-title">
+      <div class="wrap">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Requirements</span>
+          <h2 class="headline" id="req-title">What you need.</h2>
+        </div>
+        <div class="facts reqs reveal">
+          <div class="fact"><strong>Mac</strong><span>macOS 26, Apple silicon or Intel, with ClawCrew for Mac.</span></div>
+          <div class="fact"><strong>iPhone</strong><span>iOS 26.</span></div>
+          <div class="fact"><strong>Apple Watch</strong><span>watchOS 26.</span></div>
+          <div class="fact"><strong>Claude Code</strong><span>Installed on your Mac, with your own Claude subscription or account.</span></div>
+          <div class="fact"><strong>Same Wi-Fi</strong><span>Your iPhone and watch on the same network as your Mac.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="wrap narrow">
+        <div class="section-head reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2 class="headline" id="faq-title">Questions, answered.</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>Do I need Claude Code?</summary>
+            <div class="answer"><p>Yes. ClawCrew is a remote control for the Claude Code agents running on your Mac. Claude Code must be installed on your Mac and signed in with your own Claude subscription or account. What you send to your agents is handled by Claude Code under your account and Anthropic’s terms.</p></div>
+          </details>
+          <details>
+            <summary>Is ClawCrew made by Anthropic?</summary>
+            <div class="answer"><p>No. ClawCrew is an independent app that works with Claude Code. It is not affiliated with or endorsed by Anthropic.</p></div>
+          </details>
+          <details>
+            <summary>Does it work away from home?</summary>
+            <div class="answer"><p>Your iPhone and Apple Watch need to be on the same Wi-Fi network as your Mac to talk to your agents. When you are not using the Mac, notifications let you know when an agent finishes or needs you.</p></div>
+          </details>
+          <details>
+            <summary>How do the characters appear?</summary>
+            <div class="answer"><p>ClawCrew for Mac adds hooks to Claude Code. Each Claude Code window you open in Terminal appears as a character, and it disappears when you close the window. You can turn this connection off at any time from the menu bar.</p></div>
+          </details>
+          <details>
+            <summary>Where are my conversations stored?</summary>
+            <div class="answer"><p>On your Mac, in the <code>~/.clawcrew</code> folder, and on your devices. Your iPhone and Apple Watch talk directly to your Mac over your local network with a private pairing token.</p></div>
+          </details>
+          <details>
+            <summary>Can I try it without a Mac?</summary>
+            <div class="answer"><p>Yes. The iPhone app has a demo mode so you can see how it works before setting up your Mac.</p></div>
+          </details>
+          <details>
+            <summary>What does ClawCrew for Mac cost?</summary>
+            <div class="answer"><p>ClawCrew for Mac is free. It runs on macOS 26 with Apple silicon or Intel.</p></div>
+          </details>
+        </div>
+        <p class="fine">More help on the <a href="support.html">Support</a> page.</p>
+      </div>
+    </section>
+
+    <!-- Cierre -->
+    <section class="section closing" aria-labelledby="closing-title">
+      <div class="wrap reveal">
+        <img class="hero-icon" src="assets/img/icon-192.png" alt="" width="80" height="80" loading="lazy">
+        <h2 class="headline" id="closing-title">Your coding crew.<br><span class="grad-text">On your wrist.</span></h2>
+        <p class="lead">ClawCrew for iPhone and Apple Watch, with the free ClawCrew for Mac.</p>
+        <div class="store-row">
+          <a class="store" href="https://github.com/llCaballeroll/ClawCrew_WEB/releases/latest/download/ClawCrew.dmg"><span class="store-kicker">ClawCrew for Mac</span><span class="store-name">Download for Mac</span></a>
+          <a class="store soon" href="#" data-store="ios"><span class="store-kicker">Coming soon</span><span class="store-name">App Store</span></a>
+        </div>
+        <p class="hero-note">Free · macOS 26 · Apple silicon &amp; Intel</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="./"><img src="assets/img/icon-180.png" alt="" width="28" height="28" loading="lazy">ClawCrew</a>
+      <nav aria-label="Footer">
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Use</a>
+        <a href="mailto:soporte.clawcrew@outlook.com">soporte.clawcrew@outlook.com</a>
+        <a href="es/" hreflang="es" lang="es">Español</a>
+      </nav>
+      <p class="tm">Claude and Claude Code are trademarks of Anthropic, PBC. ClawCrew is an independent app and is not affiliated with or endorsed by Anthropic.</p>
+      <p>© 2026 Luis Angel Caballero Jardón. Apple, iPhone, Mac, Apple Watch, Memoji and macOS are trademarks of Apple Inc.</p>
+    </div>
+  </footer>
+
+  <script src="js/site.js" defer></script>
+</body>
+</html>
